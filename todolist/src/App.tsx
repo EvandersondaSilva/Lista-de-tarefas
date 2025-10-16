@@ -101,10 +101,12 @@ export default function App() {
 
 
       {tasks.map((item) => (
-        <section key={item} className='hero'>
+        <section key={item} className='task-item'>
           <span>{item}</span>
-          <button onClick={() => handleEdit(item)}>Editar</button>
-          <button onClick={() => handleDelete(item)}>Excluir</button>
+          <div className='buttons'>
+            <button onClick={() => handleEdit(item)}>Editar</button>
+            <button onClick={() => handleDelete(item)}>Excluir</button>
+          </div>
         </section>
       ))}
     </div>
